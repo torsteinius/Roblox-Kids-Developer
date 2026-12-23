@@ -3,8 +3,20 @@
 !/.gitignore
 !/.gitattributes
 
-# Add exceptions for approved app files one path at a time.
-# Keep these exclusions below any future exceptions.
+!/README.md
+!/ai/
+!/ai/portal/
+!/ai/portal/*.mjs
+!/ai/portal/package.json
+!/ai/portal/context/
+!/ai/portal/context/AGENTS.md
+!/ai/portal/test/
+!/ai/portal/test/*.mjs
+!/ai/tools/
+!/ai/tools/portal_preview.py
+!/ai/tools/studio_mcp.py
+
+# Keep generated files and private data outside Git.
 .env
 .env.*
 *.pem
@@ -35,3 +47,24 @@ framework/
 *.zip
 *.log
 .DS_Store
+
+# Explicitly allow the app’s hand-written frontend and its icons.
+!/ai/portal/dist/
+!/ai/portal/dist/app.js
+!/ai/portal/dist/apple-touch-icon.png
+!/ai/portal/dist/auth.html
+!/ai/portal/dist/auth.js
+!/ai/portal/dist/favicon-32.png
+!/ai/portal/dist/favicon.ico
+!/ai/portal/dist/favicon.svg
+!/ai/portal/dist/index.html
+!/ai/portal/dist/studio.css
+!/ai/portal/dist/studio.html
+!/ai/portal/dist/studio.js
+!/ai/portal/dist/style.css
+
+# Private extensions and data are excluded even inside the app.
+hotel*
+world.png
+!/ai/studio-remote/
+!/ai/studio-remote/input.mjs
