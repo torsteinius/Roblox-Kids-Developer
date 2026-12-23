@@ -1,0 +1,37 @@
+# Public repository. Permit only individually reviewed paths.
+*
+!/.gitignore
+!/.gitattributes
+
+# Add exceptions for approved app files one path at a time.
+# Keep these exclusions below any future exceptions.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*credentials*
+*secret*
+.local/
+.codex/
+node_modules/
+.tools/
+.venv/
+build/
+dist/
+coverage/
+backups/
+references/
+projects/
+games/
+framework/
+*.luau
+*.lua
+*.project.json
+*.rbxl*
+*.rbxm*
+*.zip
+*.log
+.DS_Store
