@@ -1,6 +1,6 @@
-# Fjordly
+# Fjordly Family verksted
 
-En lokal portal for Roblox-prosjekter, ideer, Git-versjoner og nedlasting av Rojo-bygg.
+Fjordly Family verksted er en lokal portal for Roblox-prosjekter, ideer, Git-versjoner og nedlasting av Rojo-bygg.
 
 Krever macOS og Node.js 22 eller nyere. Start med `node ai/portal/server.mjs` og åpne `http://127.0.0.1:34873`. Portalens lokale tilgangsnøkkel opprettes i `ai/portal/.local/lan-access-key`. Bruk nøkkelen med `/connect?key=…` for førstegangsoppsett på egen maskin. Under **Kontoer** finnes engangslenkene for de separate portalbrukerne.
 
