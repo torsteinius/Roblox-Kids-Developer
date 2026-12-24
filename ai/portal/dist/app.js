@@ -66,7 +66,6 @@ function render(){
   $('currentModel').textContent=current?.model?' Sist brukt: '+current.model+(current.modelReasoningEffort?' · '+current.modelReasoningEffort:''):'';
   $('accounts').hidden=state.user.role!=='admin';
   $('openVersions').disabled=!project;
-  $('downloads').hidden=state.user.role!=='admin';
   $('studioLink').hidden=state.user.role!=='admin';
   $('studioLink').href='/studio'+(project?'?project='+encodeURIComponent(project.id):'');
   $('composerNote').textContent=state.canUseCodex?(state.workerEnabled?'Arbeidsbestillinger utføres i valgt prosjekt. Spørsmål besvares uten bestilte kodeendringer.':'Du leser over før du sender. Forslag endrer ikke spillet automatisk.'):'Idéene lagres lokalt. Administrator kan velge å følge dem opp med Codex.';

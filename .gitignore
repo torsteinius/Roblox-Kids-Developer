@@ -4,6 +4,10 @@
 !/.gitattributes
 
 !/README.md
+!/docs/
+!/docs/images/
+!/docs/images/portal-oversikt.png
+!/docs/images/portal-versjoner.png
 !/ai/
 !/ai/portal/
 !/ai/portal/actions.mjs
